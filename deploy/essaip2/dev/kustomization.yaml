@@ -9,9 +9,9 @@ resources:
   - ../base
 images:
   - name: essaip2                   # le nom écrit dans base/app.yaml
-    newName: ghcr.io/nginx/nginx-unprivileged
-    newTag: 1.31.8-alpine         # tag précis, jamais latest
-    digest: sha256:16de44aff58d6a3906f4eb1499d930378b7f0fa96fdebc7d10962d2b2a4e794b
+    newName: ghcr.io/aslon01/essaip2
+    newTag: sha-5f6c96944917         # tag précis, jamais latest
+    digest: sha256:142a8622c819c83bcd2e3ce3e58a8e6076b8e5b4a568a202905d588599bee766
 patches:
   - target:
       kind: Ingress
